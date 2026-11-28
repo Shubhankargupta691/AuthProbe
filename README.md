@@ -32,7 +32,7 @@ python3 authprobe.py postgres@127.0.0.1 -p passwords.txt -s postgresql -n 5555 -
   / ___ \ |_| | |_| | | | |  __/| | | (_) | |_) |  __/
  /_/   \_\__,_|\__|_| |_| |_|   |_|  \___/|_.__/ \___|
 
-[*] Starting authprobe on 127.0.0.1, user authprobed: ftpuser
+[*] Starting authprobe on 127.0.0.1, Target Username: ftpuser
 [*] Attacking FTP on port 21...
 
 [+] SUCCESS | The FTP password is: test
